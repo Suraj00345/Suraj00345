@@ -34,9 +34,11 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
 </p>
 
-### Tools & Technologies
+
+### 🧰 Tools & Platforms
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker,figma,firebase" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker,figma,firebase,aws,vercel,netlify" />
 </p>
 
 ### AI & Other Skills
